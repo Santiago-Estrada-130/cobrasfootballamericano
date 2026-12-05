@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario | Cobras Cuautitlán Izcalli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- ENCABEZADO SUPERIOR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo-link">
+                <img src="img/logo-cobras.png" alt="Logo Cobras Cuautitlán Izcalli" class="logo-img">
+                <span class="logo-texto">COBRAS CUAUTITLÁN IZCALLI</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">INICIO</a>
+                <a href="baby-flag.html">BABY FLAG</a>
+                <a href="femenil.html">FEMENIL</a>
+                <a href="infantil.html">INFANTIL</a>
+                <a href="juvenil.html">JUVENIL</a>
+                <a href="calendario.html" class="active">CALENDARIO</a>
+                <a href="medios.html">MEDIOS</a>
+            </nav>
+
+            <!-- ESPACIO PARA IMAGEN / SLOGAN (a la derecha de MEDIOS). Para cambiarla, reemplaza img/slogan-header.png -->
+            <div class="nav-extra">
+                <span class="nav-extra-texto">¡MÁS QUE UN EQUIPO,<br><em>ES UNA GRAN FAMILIA!</em></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER DE LA PÁGINA -->
+    <section class="hero hero-page">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1><span>CALENDARIO</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMO PARTIDO -->
+    <section id="proximo" class="band band-white">
+        <div class="container section-centered">
+            <h2 class="section-title-light">PRÓXIMO PARTIDO</h2>
+            <div class="panel-box box-purple " style="--bg-img: url('img/calendario-proximo.png');">
+                <span class="pill-gold">CATEGORÍA JUVENIL</span>
+                <p class="vs-grande">COBRAS <span>VS</span> BENGALS</p>
+                <div class="info-grid">
+                    <div class="info-card"><i class="fa-solid fa-calendar-days"></i><h3>FECHA</h3><p>15 de noviembre</p></div>
+                    <div class="info-card"><i class="fa-solid fa-clock"></i><h3>HORA</h3><p>04:00 PM</p></div>
+                    <div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>LUGAR</h3><p>Nido de la Cobra</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="linea-dorada" style="width:100%;height:3px;background-color:#d4af37;"></div>
+
+    <!-- PARTIDOS -->
+    <section id="partidos" class="band band-purple">
+        <div class="container section-centered">
+            <h2 class="section-title-light">ULTIMOS PARTIDOS</h2>
+            <div class="panel-box box-dark " style="--bg-img: url('img/calendario-partidos.png');">
+                <table class="tabla-cobras">
+                    <thead><tr><th>FECHA</th><th>HORA</th><th>CATEGORÍA</th><th>RIVAL</th><th>LUGAR</th></tr></thead>
+                    <tbody>
+                        <tr><td>15/11</td><td>04:00 PM</td><td>JUVENIL</td><td>BENGALS</td><td>NIDO DE LA COBRA</td></tr>
+                        <tr><td>07/11</td><td>07:00 PM</td><td>JUVENIL</td><td>CACHORROS ODA</td><td>THE TIGER KINGDOM</td></tr>
+                        <tr><td>30/10</td><td>09:00 PM</td><td>JUVENIL</td><td>DRAGONES</td><td>NIDO DE LA COBRA</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <div class="linea-dorada" style="width:100%;height:3px;background-color:#d4af37;"></div>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="band band-white">
+        <div class="container section-centered">
+            <h2 class="section-title-light">RESULTADOS</h2>
+            <div class="panel-box box-dark " style="--bg-img: url('img/calendario-resultados.png');">
+                <table class="tabla-cobras">
+                    <thead><tr><th>FECHA</th><th>CATEGORÍA</th><th>RIVAL</th><th>MARCADOR</th></tr></thead>
+                    <tbody>
+                        <tr><td>15/11</td><td>JUVENIL</td><td>BENGALS</td><td>COBRAS 22 - 00 BENGALS</td></tr>
+                        <tr><td>07/11</td><td>JUVENIL</td><td>CACHORROS ODA</td><td>COBRAS 12 - 00 CACHORROS ODA</td></tr>
+                        <tr><td>30/10</td><td>JUVENIL</td><td>DRAGONES</td><td>COBRAS 06 - 16 DRAGONES</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER OSCURO -->
+    <footer id="contacto" class="footer">
+        <div class="footer-stack">
+
+            <!-- Columna 3: Contacto -->
+            <div class="footer-col">
+                <p class="footer-heading">NÚMEROS DE CONTACTO</p>
+                <div class="footer-item wa-item">
+                    <div class="wa-circle">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div class="wa-stack">
+                        <a href="https://wa.me/525577096792" target="_blank" class="wa-number">55 7709 6792</a> <span>y</span>
+                        <a href="https://wa.me/525627688688" target="_blank" class="wa-number">56 2768 8688</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna 4: Redes + registro -->
+            <div class="footer-col">
+                <p class="footer-heading">SÍGUENOS EN REDES</p>
+                    <div class="social-row">
+                    <a href="https://www.facebook.com/share/1DYXigURkt/" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/somoscobras?avpt=MXVocTg4d3d5Z2ZibQ==" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    </div>
+            </div>
+
+        </div>
+
+        <p class="copyright">© 2026 Cobras Cuautitlán Izcalli · Liga FADEMAC · Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
