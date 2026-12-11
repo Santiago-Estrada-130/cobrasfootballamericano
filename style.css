@@ -1743,3 +1743,29 @@ img {
     color: #ffffff;
     text-shadow: 0 2px 4px rgba(24, 4, 34, 0.55);
 }
+
+/* NUESTRAS CATEGORIAS: AMARILLO */
+#categorias {
+    background-color: #f5c013;
+}
+
+#categorias .section-title-light {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(24, 4, 34, 0.55);
+}
+
+/* VALORES DENTRO DE LA MISMA CAJA */
+#mision .directiva-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 34px;
+}
+
+#mision .valores-col {
+    max-width: none;
+    width: 100%;
+}
+
+#mision .valores-fila {
+    margin: 0 auto;
+}
