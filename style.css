@@ -1819,20 +1819,24 @@ img {
     margin: 16px 0 10px;
 }
 
-.cat-lista {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    text-align: center;
+.cat-sublista {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
 }
 
-.cat-lista li {
-    font-family: 'Oswald', sans-serif;
-    font-size: 1.3rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: #4b1a63;
-    padding: 5px 0;
+.cat-sub {
+    min-height: 90px;
+    padding: 14px 24px;
+}
+
+.cat-sub span {
+    font-size: 1.5rem;
+}
+
+.cat-sub .player-icon {
+    font-size: 1.8rem;
 }
 
 @media (max-width: 900px) {
