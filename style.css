@@ -1786,3 +1786,9 @@ img {
 .gallery-item {
     border: none;
 }
+
+/* VALORES DEL MISMO COLOR QUE VISIÓN Y MISIÓN */
+#mision .valores-fila span {
+    color: var(--oro-claro);
+    text-shadow: none;
+}
