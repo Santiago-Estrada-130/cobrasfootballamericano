@@ -1702,3 +1702,16 @@ img {
         font-size: 1.6rem;
     }
 }
+
+/* LA IMAGEN CUBRE TODA LA TARJETA (sin franja negra) */
+.flyer-item {
+    display: flex;
+    background-color: transparent;
+}
+
+.flyer-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
