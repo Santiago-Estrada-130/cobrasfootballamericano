@@ -1715,3 +1715,31 @@ img {
     object-fit: cover;
     object-position: center;
 }
+
+/* COLORES DE SECCIONES (alternados) */
+
+/* MORADO */
+#flyers,
+#mision,
+#equipos {
+    background-color: var(--obispo-medio);
+}
+
+#flyers .section-title-light,
+#mision .section-title-light,
+#equipos .section-title-light {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+/* AMARILLO */
+#quienes,
+#directiva {
+    background-color: #f5c013;
+}
+
+#quienes .section-title-light,
+#directiva .section-title-light {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(24, 4, 34, 0.55);
+}
