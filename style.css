@@ -1769,3 +1769,20 @@ img {
 #mision .valores-fila {
     margin: 0 auto;
 }
+
+/* VALORES EN AMARILLO */
+#mision .valores-fila span {
+    color: #f5c013;
+    text-shadow: none;
+}
+
+/* QUITAR BORDES AMARILLOS (cajas e imágenes sobre fondo morado) */
+.panel-box,
+.cat-box,
+.cat-box:hover,
+.flyer-item,
+.video-card,
+.info-card,
+.gallery-item {
+    border: none;
+}
