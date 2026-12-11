@@ -1669,3 +1669,36 @@ img {
         font-size: 1.4rem;
     }
 }
+
+/* MÁS ESPACIO EN LAS CAJAS DE CATEGORÍAS */
+.cat-grid-9 {
+    gap: 30px;
+}
+
+.cat-box {
+    min-height: 150px;
+    padding: 26px 34px;
+}
+
+.categories-box {
+    padding: 40px 36px;
+}
+
+.cat-box span {
+    font-size: 2rem;
+}
+
+@media (max-width: 768px) {
+    .cat-grid-9 {
+        gap: 20px;
+    }
+
+    .cat-box {
+        min-height: 120px;
+        padding: 20px 24px;
+    }
+
+    .cat-box span {
+        font-size: 1.6rem;
+    }
+}
