@@ -1873,3 +1873,10 @@ img {
   gap: 40px;
   flex-wrap: wrap; /* en celular se apilan solos */
 }
+
+.card-img {
+  width: 100%;
+  height: auto;          /* la altura se ajusta sola, sin recortar */
+  object-fit: contain;   /* muestra la imagen completa */
+  display: block;
+}
