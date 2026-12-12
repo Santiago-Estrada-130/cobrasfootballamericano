@@ -156,7 +156,7 @@ h1, h2 {
 }
 
 .hero + .directiva-section .directiva-box {
-    --bg-img: url('img/quienes-somos.png');
+    --bg-img: url('img/direc.png');
     position: relative;
     overflow: hidden;
 }
