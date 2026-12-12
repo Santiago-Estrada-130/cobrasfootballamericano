@@ -1880,3 +1880,8 @@ img {
   object-fit: contain;   /* muestra la imagen completa */
   display: block;
 }
+
+.card {
+  height: auto;
+  aspect-ratio: auto;
+}
