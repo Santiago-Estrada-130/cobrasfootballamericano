@@ -1885,3 +1885,12 @@ img {
   height: auto;
   aspect-ratio: auto;
 }
+/* CONVOCATORIAS: AMARILLO */
+#flyers {
+    background-color: #f5c013;
+}
+
+#flyers .section-title-light {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(24, 4, 34, 0.55);
+}
