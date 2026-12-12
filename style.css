@@ -190,7 +190,7 @@ h1, h2 {
 }
 
 .directiva-section + .directiva-section .directiva-box {
-    --bg-img: url('img/directiva.png');
+    --bg-img: url('img/direc.png');
     position: relative;
     overflow: hidden;
 }
