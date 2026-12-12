@@ -1864,3 +1864,12 @@ img {
 .band-yellow .section-title-light {
   color: #4b1a6b; /* morado oscuro para que se lea sobre el amarillo */
 }
+
+.coaches {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap; /* en celular se apilan solos */
+}
