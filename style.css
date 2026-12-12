@@ -1856,3 +1856,11 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
+
+.band-yellow {
+  background-color: #f5c518;
+}
+
+.band-yellow .section-title-light {
+  color: #4b1a6b; /* morado oscuro para que se lea sobre el amarillo */
+}
